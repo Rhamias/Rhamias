@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Roee (Rhamias)
+# 👋 Hi, I'm Roei (Rhamias)
 
 🎓 Computer Science student  
 💻 Passionate about software development and problem solving  
