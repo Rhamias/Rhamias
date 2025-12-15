@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Roee (Rhamias)
 
-<!--
-**Rhamias/Rhamias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student  
+💻 Passionate about software development and problem solving  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 What I’ve learned
+- Programming in **C / C++ / Java**
+- **Data Structures & Algorithms**
+  - Linked Lists
+  - Trees
+  - Sorting & Searching
+- Object-Oriented Programming (OOP)
+- Basic Git & GitHub workflow
+
+---
+
+## 🛠 Technologies
+- Languages: C, C++, Java
+- Tools: Git, GitHub, VS Code
+- OS: macOS, Windows
+
+---
+
+## 📂 Projects
+### 🔹 Java Project – Colman
+Academic Java project focusing on OOP principles  
+🔗 Repository: `patam-1-colman`
+
+---
+
+## 🚀 Currently learning
+- Advanced Data Structures
+- Clean Code
+- Backend basics (Node.js – upcoming)
+
+---
+
+📫 Feel free to explore my repositories
